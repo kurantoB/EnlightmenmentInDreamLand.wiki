@@ -60,3 +60,7 @@ Here's the rundown:
 
 One more knob you can control is the Camera smoothing. You can change the speed here, in the inspector for _Player_'s _Camera2D_:
 ![](https://lh3.googleusercontent.com/drive-viewer/AJc5JmQW3WYv3XAqRDbQFBjjT_ZeXhrUWiK35coboF-k6evxRJoKduq_P03e1XOxPyGs0Zkf94nMuC0)
+
+***
+
+For creating and importing a custom tile set into your scene, see the [KRINGE Wiki](https://github.com/kurantoB/KinematicallyReinterpretedImplementationNeedingGodotEngine/wiki#making-a-custom-level).
