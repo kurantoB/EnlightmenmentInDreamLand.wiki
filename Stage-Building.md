@@ -1,5 +1,3 @@
-# Stage Building
-
 Here's a walkthrough of Enlightenment in Dream Land stage building~
 
 There's no any code here, but it's best if you are familiar with Godot's [editor](https://docs.godotengine.org/en/stable/getting_started/introduction/first_look_at_the_editor.html), especially [TileMap](https://docs.godotengine.org/en/stable/tutorials/2d/using_tilemaps.html).
@@ -20,4 +18,4 @@ Tip: When editing a TileMap, Go to Project > Project Settings... and under the G
 
 ***
 
-You can drag the player to your desired starting location. By default, it is placed near the scene's origin, which is where the lines intersect.
+You can drag Satori to your desired starting location. By default, she's placed near the scene's origin, which is where the lines intersect.
