@@ -57,3 +57,6 @@ Here's the rundown:
 * Gravity Lite: weaker gravity when flying
 * Max Fall Speed: tiles per second (terminal velocity)
 * Max Fall Speed Lite: slower terminal velocity when flying
+
+One more knob you can control is the Camera smoothing. You can change the speed here, in the inspector for _Player_'s _Camera2D_:
+![](https://lh3.googleusercontent.com/drive-viewer/AJc5JmQW3WYv3XAqRDbQFBjjT_ZeXhrUWiK35coboF-k6evxRJoKduq_P03e1XOxPyGs0Zkf94nMuC0)
