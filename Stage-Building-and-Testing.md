@@ -36,4 +36,24 @@ The _Scene_ needs to read in all its TileMaps. It keeps track of them through Ti
 
 ## Scene Properties: General
 
+Further down the list, you'll see all sorts of game properties. You can edit them as the game is running to see its effects change in real time. They're also specific to the current scene only, so you won't have to worry about accidentally changing the game parameters in everyone else's scenes.
+
 ![](https://lh3.googleusercontent.com/drive-viewer/AJc5JmTwl_rHehy13Sly34rqCpzqfvgeOkhYpSWEJSsYP3bGmUywgoBsxZpoVwEFo15Q7ctisQNaeik)
+
+Here's the rundown:
+
+* Player Move Speed: tiles per second
+* Dash Speed: same as above
+* Player Jump Speed: same as above
+* Player Jump Duration: how long you can sustain a jump by holding the key
+* Player Float Speed: initial speed of your float action
+* Player Float Cooldown: minimum interval in seconds between float actions
+* Player Dash Window: double tap window duration in seconds
+* Player Slide Duration: seconds
+* Player Recoil Duration: seconds
+* Player Invincible Duration: in seconds (this refers to the invincibility you gain upon taking damage)
+* Move Acceleration: tiles per second per second (noticeable when starting to move / stopping / changing directions)
+* Gravity: tiles per second per second
+* Gravity Lite: weaker gravity when flying
+* Max Fall Speed: tiles per second (terminal velocity)
+* Max Fall Speed Lite: slower terminal velocity when flying
