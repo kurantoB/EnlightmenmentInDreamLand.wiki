@@ -6,4 +6,11 @@
 * You can add other TileMaps to _Scene_ for backgrounds and foregrounds.
 * The tile set resources are in `res://Tile Sets`.
 
-Tip: 
+***
+
+Tip: Go to Project > Project Settings... and under the General tab, look for Rendering > Environment. Set the Default Clear Color to something lighter than black so the dark outlines in the tile sets are more visible.
+
+![](https://drive.google.com/file/d/1LbLEMmR4PCp_s8CItSVa79qyxYy6TJY5/preview)
+
+***
+
