@@ -1,6 +1,6 @@
 Here's a walkthrough of Enlightenment in Dream Land stage building~
 
-There's no any code here, but it's best if you are familiar with Godot's [editor](https://docs.godotengine.org/en/stable/getting_started/introduction/first_look_at_the_editor.html), especially [TileMap](https://docs.godotengine.org/en/stable/tutorials/2d/using_tilemaps.html).
+There's no coding involved here, but it's best if you are familiar with Godot's [editor](https://docs.godotengine.org/en/stable/getting_started/introduction/first_look_at_the_editor.html), especially [TileMap](https://docs.godotengine.org/en/stable/tutorials/2d/using_tilemaps.html).
 
 ***
 
