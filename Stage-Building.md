@@ -14,3 +14,4 @@ Tip: When editing a TileMap, Go to Project > Project Settings... and under the G
 
 ***
 
+You can drag the player to your desired starting location. By default, it is placed near the scene's origin, which is where the lines intersect.
