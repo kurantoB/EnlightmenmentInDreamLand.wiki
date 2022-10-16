@@ -8,7 +8,7 @@ There's no coding involved here, but it's best if you are familiar with Godot's 
 
 * In the scene hierarchy, the _Stage_ TileMap under _Scene_ is the platform elements.
 * You can add other TileMaps to _Scene_ for backgrounds and foregrounds.
-  * For consistency's sake, _StageProps_ is where the doors are kept, since they're not strictly a platform element. I put other items here that are in the same layer as the platform, but don't interact with the player (instead appearing behind her).
+  * For consistency's sake, _StageProps_ is where the doors are kept, since they're not strictly a platform element. I put other items here that are in the same layer as the platform elements but don't physically interact with the player (instead appearing behind her).
 * The tile set resources are in `res://Tile Sets`.
 
 ***
