@@ -4,6 +4,8 @@ There's no coding involved here, but it's best if you are familiar with Godot's 
 
 ***
 
+# Getting Started
+
 ![](https://lh3.googleusercontent.com/q55BGbbHjEJ8eUO2qOHvLBd2-jtVfRzzX4Qj1Iw5YS-pBqhd0gJjSWZBjwRWVzwFXug=w1200-h630-p)
 
 * In the scene hierarchy, the _Stage_ TileMap under _Scene_ is the platform elements.
@@ -20,6 +22,8 @@ Tip: When editing a TileMap, Go to Project > Project Settings... and under the G
 
 ***
 
+## Scene Properties: TileMaps
+
 The _Scene_ needs to read in all its TileMaps. It keeps track of them through Tilemaps To Scale, Tilemaps To Parallax Scroll, and Parallax Scroll Factors.
 
 ![](https://lh3.googleusercontent.com/drive-viewer/AJc5JmTsODPaTUUiN8C_kvQDzGh91FFlRBBqAT8yGJqttARPLS_JrrU9IXgIsBDyJuNOR9pqCb5MGJE)
@@ -27,3 +31,9 @@ The _Scene_ needs to read in all its TileMaps. It keeps track of them through Ti
  - Tilemaps To Scale: Set this to the names of the TileMaps (besides _Stage_) that you want scaled to the same proportions as everything else (usually it's all of them).
  - Tilemaps To Parallax Scroll: Set this to the names of the TileMaps that should have parallax scrolling.
  - Parallax Scroll Factors: Set the decimal value of parallax scrolls, each corresponding to the respective TileMap in the above property. The closer it is to 1, the closer its movement will be with the platform elements. The closer it is to 0, the slower it moves.
+
+***
+
+## Scene Properties: General
+
+![](https://lh3.googleusercontent.com/drive-viewer/AJc5JmTwl_rHehy13Sly34rqCpzqfvgeOkhYpSWEJSsYP3bGmUywgoBsxZpoVwEFo15Q7ctisQNaeik)
