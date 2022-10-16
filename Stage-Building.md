@@ -10,7 +10,7 @@
 
 Tip: Go to Project > Project Settings... and under the General tab, look for Rendering > Environment. Set the Default Clear Color to something lighter than black so the dark outlines in the tile sets are more visible.
 
-![](https://drive.google.com/file/d/1LbLEMmR4PCp_s8CItSVa79qyxYy6TJY5/preview?usp=embed_googleplus)
+![](https://lh3.googleusercontent.com/drive-viewer/AJc5JmQVsuJ7oASbLFnpmZP7h6nm-MdC7JgQsBpqfVolmR5UQ7nKq_hOzSMpVm1KvUoqXsUN6Jcs1ys)
 
 ***
 
