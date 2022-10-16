@@ -8,7 +8,7 @@
 
 ***
 
-Tip: Go to Project > Project Settings... and under the General tab, look for Rendering > Environment. Set the Default Clear Color to something lighter than black so the dark outlines in the tile sets are more visible.
+Tip: When editing a TileMap, Go to Project > Project Settings... and under the General tab, look for Rendering > Environment. Set the Default Clear Color to something lighter than black so the dark outlines in the tile sets are more visible.
 
 ![](https://lh3.googleusercontent.com/drive-viewer/AJc5JmQVsuJ7oASbLFnpmZP7h6nm-MdC7JgQsBpqfVolmR5UQ7nKq_hOzSMpVm1KvUoqXsUN6Jcs1ys)
 
