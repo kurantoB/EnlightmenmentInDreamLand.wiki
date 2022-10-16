@@ -10,6 +10,7 @@ There's no coding involved here, but it's best if you are familiar with Godot's 
 * You can add other TileMaps to _Scene_ for backgrounds and foregrounds.
   * For consistency's sake, _StageProps_ is where the doors are kept, since they're not strictly a platform element. I put other items here that are in the same layer as the platform elements but don't physically interact with the player (instead appearing behind her).
 * The tile set resources are in `res://Tile Sets`.
+* You can drag Satori to your desired starting location. By default, she's placed near the scene's origin, which is where the lines intersect.
 
 ***
 
@@ -19,4 +20,10 @@ Tip: When editing a TileMap, Go to Project > Project Settings... and under the G
 
 ***
 
-You can drag Satori to your desired starting location. By default, she's placed near the scene's origin, which is where the lines intersect.
+The _Scene_ needs to read in all its TileMaps. It keeps track of them through Tilemaps To Scale, Tilemaps To Parallax Scroll, and Parallax Scroll Factors.
+
+![](https://lh3.googleusercontent.com/drive-viewer/AJc5JmTsODPaTUUiN8C_kvQDzGh91FFlRBBqAT8yGJqttARPLS_JrrU9IXgIsBDyJuNOR9pqCb5MGJE)
+
+ - Tilemaps To Scale: Set this to the names of the TileMaps (besides _Stage_) that you want scaled to the same proportions as everything else (usually it's all of them).
+ - Tilemaps To Parallax Scroll: Set this to the names of the TileMaps that should have parallax scrolling.
+ - Parallax Scroll Factors: Set the decimal value of parallax scrolls, each corresponding to the respective TileMap in the above property. The closer it is to 1, the closer its movement will be with the platform elements. The closer it is to 0, the slower it moves.
