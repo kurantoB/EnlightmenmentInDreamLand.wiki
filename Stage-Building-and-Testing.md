@@ -4,7 +4,7 @@ There's no coding involved here, but it's best if you are familiar with Godot's 
 
 ***
 
-# Getting Started
+## Getting Started
 
 ![](https://lh3.googleusercontent.com/q55BGbbHjEJ8eUO2qOHvLBd2-jtVfRzzX4Qj1Iw5YS-pBqhd0gJjSWZBjwRWVzwFXug=w1200-h630-p)
 
